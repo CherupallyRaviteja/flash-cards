@@ -1,0 +1,1 @@
+,bg=BACKGROUND_COLOR
